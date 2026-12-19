@@ -345,8 +345,7 @@ body {
     .hero-content {
         flex-direction: column-reverse;
         text-align: center;
-        gap: 0.6rem;
-        padding : 0 0.75rem;
+        gap: 30px;
     }
     
     .circular-image {
@@ -1380,3 +1379,44 @@ section {
     margin-bottom: 1rem;
 }
 
+/* Mobile hero: keep text and photo side by side, photo fully visible */
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: row;
+        justify-content: space-between;
+        gap: 0.6rem;
+        padding: 0 0.75rem;
+    }
+
+    .hero-content {
+        flex: 1;
+        min-width: 0;
+        max-width: none;
+    }
+
+    .hero-image {
+        flex-shrink: 0;
+    }
+
+    .circular-image {
+        width: min(40vw, 200px);
+        height: min(40vw, 200px);
+        border-width: 3px;
+    }
+
+    .hero-title {
+        font-size: 1.7rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1.05rem;
+        line-height: 1.45;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+        padding: 0.7rem 0.5rem;
+        justify-content: center;
+        text-align: center;
+    }
+}
