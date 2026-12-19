@@ -1420,3 +1420,13 @@ section {
         text-align: center;
     }
 }
+
+
+/* Reduce the empty space under the navbar */
+@media (max-width: 768px) {
+    .hero {
+        min-height: auto;
+        padding: 2rem 0.75rem 5.5rem;
+    }
+}
+
