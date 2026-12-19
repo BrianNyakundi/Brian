@@ -345,7 +345,7 @@ body {
     .hero-content {
         flex-direction: column-reverse;
         text-align: center;
-        gap: 30px;
+        gap: 10px;
     }
     
     .circular-image {
