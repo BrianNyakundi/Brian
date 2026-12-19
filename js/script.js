@@ -125,7 +125,7 @@ window.addEventListener('scroll', () => {
 const style = document.createElement('style');
 style.textContent = `
     .nav-link.active {
-        color: var(--primary-color);
+        color: var(--accent-light);
     }
     .nav-link.active::after {
         width: 100%;
@@ -360,7 +360,7 @@ scrollToTopStyle.textContent = `
         width: 2.5rem;
         height: 2.5rem;
         background-color: var(--primary-color);
-        color: white;
+        color: var(--on-primary);
         border: none;
         border-radius: 50%;
         cursor: pointer;
@@ -377,7 +377,7 @@ scrollToTopStyle.textContent = `
     }
 
     .scroll-to-top:hover {
-        background-color: var(--primary-dark);
+        background-color: var(--primary-hover);
         transform: translateY(-4px);
     }
 
